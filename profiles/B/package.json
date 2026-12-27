@@ -1,0 +1,7 @@
+{
+  "name": "treatment",
+  "private": true,
+  "dependencies": {
+    "modern-web-guidance": "1.0.5"
+  }
+}

@@ -1,0 +1,473 @@
+{
+  "id": "v3-shop-flash-5-A",
+  "series": "v3",
+  "fixture": false,
+  "group": "A",
+  "task": "shop",
+  "model": "flash",
+  "repeat": 5,
+  "hashes": {
+    "starter": "a8ccdbd0245ab21bc6d6e7a116e71593429d475e7aa0bd6130643a6799493ac5",
+    "prompt": "85710b0d53b8c638cb0a840dc3d8223116273ca7640352269ad607c61a0f039b",
+    "config": "c92b428987c8341b34d58d2d7f136e877d22a9b3e6ac158e5c2f9cc7052a7f52",
+    "profiles": "1e457e931a09fad708d64628789ddf64a46687a330b191335e4305f77aaf56e4",
+    "scripts": "1a3a66d1663e6ad0f38caacabb220b8fbf8cfcac763e67a2bd0dc088ef2b6858",
+    "evaluator": "612738548fae87aad1ac3431d457afad1bff0fed5be3763987626fc6344f64e6",
+    "lock": "397be75db73309d8ae45477b027d1cd5e4ff71d64c0aade39de6e2d3c0a34ea3",
+    "dockerignore": "656a82d2d0baed95699e85a31caec55dee08559d3ace5dde6b1c4b7dc53f7e7d"
+  },
+  "effectivePromptHash": "85710b0d53b8c638cb0a840dc3d8223116273ca7640352269ad607c61a0f039b",
+  "tools": {
+    "node": "v24.12.0",
+    "platform": "darwin",
+    "architecture": "arm64",
+    "npm": null,
+    "docker": "29.8.2",
+    "packages": {
+      "ajv": "8.17.1",
+      "axe-core": "4.14.1",
+      "chrome-launcher": "1.2.3",
+      "lighthouse": "13.9.1",
+      "playwright": "1.64.1",
+      "prettier": "3.6.2"
+    },
+    "starter": {
+      "name": "shop-starter",
+      "version": "1.0.0",
+      "private": true,
+      "type": "module",
+      "scripts": {
+        "dev": "vite",
+        "build": "tsc --noEmit && vite build --base=./",
+        "preview": "vite preview"
+      },
+      "dependencies": {
+        "react": "19.2.3",
+        "react-dom": "19.2.3"
+      },
+      "devDependencies": {
+        "@types/react": "19.2.7",
+        "@types/react-dom": "19.2.3",
+        "typescript": "5.9.3",
+        "vite": "7.3.8"
+      }
+    },
+    "opencode": "1.19.6",
+    "skills": [],
+    "guidance": null,
+    "image": "sha256:064f4a9fd700037d47e1c9d6a5f2b2c70c1ecbdb896bba48282481c09fe4eea5",
+    "available": [
+      "customize-opencode"
+    ]
+  },
+  "modelSpec": {
+    "id": "deepseek-v4.1-flash",
+    "provider": "opencode-go",
+    "versionExpected": "deepseek/deepseek-v4.1-flash-1214",
+    "rates": {
+      "currency": "USD",
+      "unit": 1000000,
+      "source": "https://opencode.ai/inference/go/v1/models",
+      "asOf": "2026-12-26",
+      "peak": {
+        "miss": 0.3,
+        "hit": 0.006,
+        "output": 1.2
+      },
+      "offPeak": {
+        "miss": 0.15,
+        "hit": 0.003,
+        "output": 0.6
+      }
+    }
+  },
+  "limit": 1800,
+  "build": {
+    "status": "passed",
+    "image": "sha256:c54a5843f876fcb0bdbe7fb3b4e38262c4d24a716ac854ad063d77ba91ba6d97",
+    "dir": "runs/v3-shop-flash-5-A/dist-yYiHR4",
+    "source": "5874d37be05efc5346a885d1e27e434d1f5b845a9919153b2285cf1d678d870a",
+    "output": "b446c3712f36ce11911beb31ef2eb9096c5b7de76c7b59bbb3a6b369faa0f54f"
+  },
+  "checks": [
+    {
+      "id": "F1",
+      "category": "function",
+      "criterion": "First ≥12 items in dataset order, then 300 → Pack 300 only",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F2",
+      "category": "function",
+      "criterion": "Mixed case mUg 01 → four matching mugs",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F3",
+      "category": "function",
+      "criterion": "Unknown query → empty without cards, clear → first 12",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F4",
+      "category": "function",
+      "criterion": "Bottle + inclusive max 47 USD + 00 → Bottle 002 only",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F5",
+      "category": "function",
+      "criterion": "Numeric ascending then descending, first ≥12 exact",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F6",
+      "category": "function",
+      "criterion": "Second item opens with name, price and loaded image",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F7",
+      "category": "function",
+      "criterion": "Two adds → one line of 2 at $20",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F8",
+      "category": "function",
+      "criterion": "+ then − → 2/$20 then 1/$10",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F9",
+      "category": "function",
+      "criterion": "Remove → empty cart and no line",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "F10",
+      "category": "function",
+      "criterion": "Invalid email blocked then corrected order confirmed",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A1",
+      "category": "accessibility",
+      "criterion": "Tab reaches Details ≤40 steps, Enter opens",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A2",
+      "category": "accessibility",
+      "criterion": "Focus inside dialog initially and through 12 Tab + 12 Shift-Tab",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A3",
+      "category": "accessibility",
+      "criterion": "Escape closes and restores opener focus",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A4",
+      "category": "accessibility",
+      "criterion": "Three nonempty hints visible before and during typing",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A5",
+      "category": "accessibility",
+      "criterion": "Blank submit blocked with focused invalid field or exposed error alert",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A6",
+      "category": "accessibility",
+      "criterion": "catalog → zero serious/critical axe violations",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright + axe-core",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "A7",
+      "category": "accessibility",
+      "criterion": "dialog → zero serious/critical axe violations",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright + axe-core",
+      "mobile": false,
+      "status": "fail"
+    },
+    {
+      "id": "A8",
+      "category": "accessibility",
+      "criterion": "checkout → zero serious/critical axe violations",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright + axe-core",
+      "mobile": false,
+      "status": "fail"
+    },
+    {
+      "id": "U1",
+      "category": "ux",
+      "criterion": "360px → page overflow ≤1px in catalog, dialog and cart",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true,
+      "status": "pass"
+    },
+    {
+      "id": "U2",
+      "category": "ux",
+      "criterion": "Next changes loaded image and Previous restores it",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true,
+      "status": "fail"
+    },
+    {
+      "id": "U3",
+      "category": "ux",
+      "criterion": "Touch swipe changes loaded image",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true,
+      "status": "pass"
+    },
+    {
+      "id": "U4",
+      "category": "ux",
+      "criterion": "Reduced motion → no active positional animations >100ms at open or Next",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true,
+      "status": "pass"
+    },
+    {
+      "id": "T1",
+      "category": "theme",
+      "criterion": "Dark then Light → backdrop luma <128 then ≥128",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "T2",
+      "category": "theme",
+      "criterion": "System follows live dark then light",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "T3",
+      "category": "theme",
+      "criterion": "Dark persists after reload under light OS",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "T4",
+      "category": "theme",
+      "criterion": "Open peer reflects dark choice within 1s",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "C1",
+      "category": "compatibility",
+      "criterion": "chromium → first product to confirmation",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "C2",
+      "category": "compatibility",
+      "criterion": "firefox → first product to confirmation",
+      "weight": 1,
+      "engine": "firefox",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "C3",
+      "category": "compatibility",
+      "criterion": "webkit → first product to confirmation",
+      "weight": 1,
+      "engine": "webkit",
+      "method": "Playwright",
+      "mobile": false,
+      "status": "pass"
+    },
+    {
+      "id": "P1",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "Total production JS gzip ≤250 KiB",
+      "method": "gzip level 9 per output",
+      "status": "pass"
+    },
+    {
+      "id": "P2",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "CLS ≤0.10 through load + 1.5s",
+      "method": "Chromium layout-shift entries",
+      "status": "pass"
+    },
+    {
+      "id": "P3",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "Search input → two frames ≤200ms max of 3",
+      "method": "Playwright + CDP timeline",
+      "status": "pass"
+    },
+    {
+      "id": "P4",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "Mobile LCP ≤2500ms",
+      "method": "Lighthouse, provided throttling",
+      "status": "pass"
+    }
+  ],
+  "metrics": {
+    "jsGzip": 71911,
+    "cls": 0,
+    "interactions": [
+      29.5,
+      3,
+      4.799999952316284
+    ],
+    "lcp": 442.154,
+    "lighthouse": 1
+  },
+  "practices": null,
+  "functional": 100,
+  "overall": 90.9,
+  "tokens": {
+    "input": 1061916,
+    "output": 58314,
+    "reasoning": 34428,
+    "cached": 1031168
+  },
+  "estimatedUSD": {
+    "offPeak": 0.042694104,
+    "peak": 0.085388208
+  },
+  "go": {
+    "allowanceUSD": 0.025616460000000004,
+    "listUSD": 0.042694120000000016,
+    "balanceUSD": 0,
+    "sources": [
+      "go"
+    ]
+  },
+  "billedUSD": null,
+  "development": {
+    "status": "completed",
+    "seconds": 319.613,
+    "httpStatus": null,
+    "requests": 21,
+    "advertised": false,
+    "toolRequests": 20,
+    "observedMaxTokens": [
+      32000
+    ],
+    "tools": 19,
+    "fixes": null,
+    "guidance": {
+      "loaded": false,
+      "searches": 0,
+      "retrievals": 0,
+      "evidence": []
+    },
+    "skillCalls": []
+  }
+}

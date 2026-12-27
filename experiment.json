@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "series": "v3",
+  "pilotIds": [
+    "shop-flash-1-B",
+    "shop-flash-1-A",
+    "v2-shop-flash-1-A",
+    "v2-shop-flash-1-B"
+  ],
+  "tasks": {
+    "shop": {
+      "prompt": "prompts/task.md",
+      "starter": "starter",
+      "suite": "shop"
+    }
+  },
+  "models": {
+    "flash": {
+      "id": "deepseek-v4.1-flash",
+      "provider": "opencode-go",
+      "versionExpected": "deepseek/deepseek-v4.1-flash-1214",
+      "rates": {
+        "currency": "USD",
+        "unit": 1000000,
+        "source": "https://opencode.ai/inference/go/v1/models",
+        "asOf": "2026-12-26",
+        "peak": {
+          "miss": 0.3,
+          "hit": 0.006,
+          "output": 1.2
+        },
+        "offPeak": {
+          "miss": 0.15,
+          "hit": 0.003,
+          "output": 0.6
+        }
+      }
+    }
+  },
+  "groups": {
+    "A": {
+      "target": "a",
+      "skills": []
+    },
+    "B": {
+      "target": "b",
+      "skills": [
+        "modern-web-guidance"
+      ],
+      "instruction": "Before writing or modifying any code, use the skill tool to load the modern-web-guidance skill by name. Follow its instructions. Use its local modern-web-guidance CLI to search for guidance relevant to the task, retrieve the relevant guides and read them. Apply the guidance during implementation and review; consult it again when needed. Do not merely mention the skill or rely on prior knowledge. Keep all task requirements and dependency constraints unchanged."
+    }
+  },
+  "repeats": 5,
+  "seconds": 1800,
+  "seed": 2197
+}

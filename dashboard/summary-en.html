@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Modern Web Guidance and DeepSeek | Frontend Skills Benchmark</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="mast">
+      <div class="wrap">
+        <a class="brand" href="./"
+          ><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true">
+            <path
+              d="M5 24 32 8M5 9 32 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+            />
+            <g fill="var(--a)">
+              <circle cx="6" cy="9" r="5" />
+              <circle cx="6" cy="24" r="5" />
+            </g>
+            <path
+              fill="var(--b)"
+              d="M31 2l6 6-6 6-6-6zm0 16 6 6-6 6-6-6z"
+            /></svg
+          >Frontend Skills Benchmark</a
+        ><a class="lang" href="./" lang="ru">Русский отчёт</a>
+      </div>
+    </header>
+    <main class="wrap english">
+      <div class="intro">
+        <div>
+          <h1>What changed with Modern Web Guidance?</h1>
+          <p>
+            <a
+              href="https://developer.chrome.com/docs/modern-web-guidance/get-started"
+              >Modern Web Guidance</a
+            >
+            is a set of skills from Google that gives coding agents web
+            development guidance and browser compatibility data. DeepSeek V4.1
+            Flash built the same React shop in ten independent sessions. In five
+            of them, the agent had access to the skill and explicit instructions
+            to use it.
+          </p>
+        </div>
+        <div class="by">
+          <div class="profiles">
+            <a href="https://github.com/ignateff" rel="me">GitHub</a>
+            <a href="https://setka.ru/users/019d371e-95b8-7d43-88ae-1913eff1a1c9" rel="me">Setka</a>
+            <a href="https://www.linkedin.com/in/vasiliy-ignatiev/" rel="me">LinkedIn</a>
+          </div>
+          <time datetime="2026-12-26">26 December 2026</time>
+        </div>
+      </div>
+      <p id="loading" role="status">Loading measurements…</p>
+      <div id="report" hidden>
+        <div class="split">
+          <div>
+            <h2>Four complete pairs</h2>
+            <p id="en-lead"></p>
+            <p id="en-counter"></p>
+            <p id="en-retry"></p>
+          </div>
+          <div>
+            <table class="averages">
+              <caption class="sr">
+                Means for pairs 1, 2, 3 and 5
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Metric</th>
+                  <th scope="col">A</th>
+                  <th scope="col">B</th>
+                </tr>
+              </thead>
+              <tbody id="averages"></tbody>
+            </table>
+            <p class="note key">
+              A check marks the better value. We highlight gaps of at least 3
+              percentage points for pass rates or 10% relative to A for resource
+              use and speed. Cache counts have no preferred direction. These are
+              visual thresholds only.
+            </p>
+          </div>
+        </div>
+        <section class="block finding" id="conclusion">
+          <h2>What we learned</h2>
+          <p id="finding"></p>
+          <p>
+            For this shop, the clearest benefit was fewer accessibility
+            failures. Functional coverage was already at the ceiling. The extra
+            time and quota bought no consistent improvement in loading speed.
+            One of five sessions with guidance stopped before producing a build.
+          </p>
+          <p>
+            We would keep an independent accessibility check even with guidance.
+            With guidance, the third shop still had a contrast issue and the
+            first failed the swipe test. Four complete pairs cannot establish a
+            general effect or separate the skill from the instruction to use it.
+          </p>
+        </section>
+      </div>
+      <section class="block">
+        <h2>How to read these results</h2>
+        <div class="split">
+          <p>
+            Each of the 33 checks has equal weight. We count all five
+            assignments per group for reliability. B4 reached the 32,000-token
+            response limit. Its quality and performance measurements are
+            missing. The separate retry does not replace it. Price measures the
+            dollar value of the OpenCode Go allowance used by a session.
+          </p>
+          <p>
+            The native skill loader encountered a ripgrep error. Direct file
+            reads and CLI calls document consultation. This study combines
+            access with instructions. One task, one model, shared provider
+            cache, one lab measurement per build and no blinded code review
+            limit interpretation. The results are descriptive and do not
+            establish statistical significance.
+          </p>
+        </div>
+      </section>
+      <div class="links">
+        <a href="./#results">Paired charts</a><a href="./#runs">All attempts</a
+        ><a href="./#compare">Live demos</a><a href="task.md">Task A</a
+        ><a href="task-B.md">Task B</a><a href="protocol.md">Protocol</a
+        ><a href="./#tests">All 33 checks (in Russian)</a
+        ><a href="criteria.json">Criteria (JSON)</a><a href="data.json">Data</a
+        ><a href="evidence.json">Evidence</a
+        ><a href="https://github.com/ignateff/frontend-skills-benchmark"
+          >Source</a
+        >
+      </div>
+    </main>
+    <footer class="wrap">Frontend Skills Benchmark, series v3</footer>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

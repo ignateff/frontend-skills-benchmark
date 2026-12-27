@@ -1,0 +1,32 @@
+{
+  "modal": {
+    "score": null,
+    "evidence": "",
+    "benefit": "",
+    "tradeoff": ""
+  },
+  "gallery": {
+    "score": null,
+    "evidence": "",
+    "benefit": "",
+    "tradeoff": ""
+  },
+  "forms": {
+    "score": null,
+    "evidence": "",
+    "benefit": "",
+    "tradeoff": ""
+  },
+  "themes": {
+    "score": null,
+    "evidence": "",
+    "benefit": "",
+    "tradeoff": ""
+  },
+  "rendering": {
+    "score": null,
+    "evidence": "",
+    "benefit": "",
+    "tradeoff": ""
+  }
+}

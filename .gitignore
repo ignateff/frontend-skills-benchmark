@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.cache/
+.local/
+_site/
+.env*
+*.log
+.DS_Store
+runs/*
+!runs/.gitkeep
+results/*
+!results/.gitkeep

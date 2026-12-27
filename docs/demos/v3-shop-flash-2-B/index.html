@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <meta
+      name="description"
+      content="Field Supply — mugs, bottles and packs for everyday use."
+    />
+    <title>Field Supply</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem("field-supply-theme");
+          if (theme === "light" || theme === "dark") {
+            document.documentElement.dataset.theme = theme;
+            var meta = document.querySelector('meta[name="color-scheme"]');
+            if (meta) meta.content = theme;
+          }
+        } catch (error) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="./assets/index-CDOa0sw9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B-52e5rz.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

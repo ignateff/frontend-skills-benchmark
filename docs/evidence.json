@@ -1,0 +1,60 @@
+{
+  "source": "Frozen v3 result.json and raw evaluator output. Only non-private selected findings.",
+  "examples": [
+    {
+      "pair": "A2 → B2",
+      "test": "A6–A8 / axe-core",
+      "title": "Доступное имя корзины",
+      "description": "A2: серьёзное нарушение label-content-name-mismatch у .cart-btn в каталоге, диалоге и checkout. Видимая подпись должна входить в доступное имя элемента, чтобы голосовое управление могло его найти.",
+      "comparison": "B2: ни одного serious/critical нарушения в этих трёх сценариях (один moderate heading-order в checkout)."
+    },
+    {
+      "pair": "A5 → B5",
+      "test": "A7–A8 / axe-core",
+      "title": "Контраст текста и кнопок",
+      "description": "A5: серьёзные нарушения color-contrast у кнопки Add to cart, названий и цен строк, кнопок удаления и оформления заказа.",
+      "comparison": "B5: axe-core не обнаружил нарушений в этих двух сценариях."
+    },
+    {
+      "pair": "A5 → B5",
+      "test": "U2 / Playwright",
+      "title": "Карусель товаров",
+      "description": "В A5 не пройдена проверка следующего и предыдущего изображения на мобильной ширине.",
+      "comparison": "В B5 эта проверка пройдена. Это сценарный тест, а не ручная проверка на телефоне."
+    },
+    {
+      "pair": "A3 → B3",
+      "test": "A7 / axe-core",
+      "title": "Skill не гарантирует качество",
+      "description": "В B3 осталось серьёзное нарушение color-contrast кнопки .btn-primary в диалоге.",
+      "comparison": "Даже после чтения руководства результат требует независимой проверки."
+    }
+  ],
+  "guidanceAudit": [
+    {
+      "run": "B1",
+      "skill": "read SKILL.md line 8; CLI search lines 16–17; retrieve 20–21; read guides 24–25, 28–29"
+    },
+    {
+      "run": "B2",
+      "skill": "read SKILL.md line 8; search 16; retrieve 19, 28; read guides 22, 25, 31"
+    },
+    {
+      "run": "B3",
+      "skill": "read SKILL.md line 5; search 13, 17; retrieve 20–22, 47; read guides 25–26, 29–30, 50, 53"
+    },
+    {
+      "run": "B4",
+      "skill": "read SKILL.md line 9; search 15, 18–19; retrieve 22–24; generation ended at response limit, no app changes"
+    },
+    {
+      "run": "B5",
+      "skill": "read SKILL.md line 8; search 20–21; retrieve 25–28; read guides 31–34"
+    },
+    {
+      "run": "B4-R",
+      "skill": "Supplementary retry: read SKILL.md line 5; CLI search 20; retrieve 24–26, 32–34. Outside main statistics."
+    }
+  ],
+  "auditNote": "The native skill loader reported a ripgrep error in group B; the agent fell back to direct SKILL.md reads and CLI commands. Some automated counters missed the fallback. The manual evidence verifies consultation, not exclusive causal attribution or quality of application."
+}

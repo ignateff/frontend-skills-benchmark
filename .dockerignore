@@ -1,0 +1,10 @@
+**
+!starter/
+!starter/**
+!profiles/
+!profiles/package*.json
+!profiles/B/
+!profiles/B/package*.json
+!profiles/relay.mjs
+**/node_modules
+**/dist

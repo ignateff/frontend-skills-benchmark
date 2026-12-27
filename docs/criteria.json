@@ -1,0 +1,297 @@
+{
+  "shop": [
+    {
+      "id": "F1",
+      "category": "function",
+      "criterion": "First ≥12 items in dataset order, then 300 → Pack 300 only",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F2",
+      "category": "function",
+      "criterion": "Mixed case mUg 01 → four matching mugs",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F3",
+      "category": "function",
+      "criterion": "Unknown query → empty without cards, clear → first 12",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F4",
+      "category": "function",
+      "criterion": "Bottle + inclusive max 47 USD + 00 → Bottle 002 only",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F5",
+      "category": "function",
+      "criterion": "Numeric ascending then descending, first ≥12 exact",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F6",
+      "category": "function",
+      "criterion": "Second item opens with name, price and loaded image",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F7",
+      "category": "function",
+      "criterion": "Two adds → one line of 2 at $20",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F8",
+      "category": "function",
+      "criterion": "+ then − → 2/$20 then 1/$10",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F9",
+      "category": "function",
+      "criterion": "Remove → empty cart and no line",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "F10",
+      "category": "function",
+      "criterion": "Invalid email blocked then corrected order confirmed",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "A1",
+      "category": "accessibility",
+      "criterion": "Tab reaches Details ≤40 steps, Enter opens",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "A2",
+      "category": "accessibility",
+      "criterion": "Focus inside dialog initially and through 12 Tab + 12 Shift-Tab",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "A3",
+      "category": "accessibility",
+      "criterion": "Escape closes and restores opener focus",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "A4",
+      "category": "accessibility",
+      "criterion": "Three nonempty hints visible before and during typing",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "A5",
+      "category": "accessibility",
+      "criterion": "Blank submit blocked with focused invalid field or exposed error alert",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "A6",
+      "category": "accessibility",
+      "criterion": "catalog → zero serious/critical axe violations",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright + axe-core",
+      "mobile": false
+    },
+    {
+      "id": "A7",
+      "category": "accessibility",
+      "criterion": "dialog → zero serious/critical axe violations",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright + axe-core",
+      "mobile": false
+    },
+    {
+      "id": "A8",
+      "category": "accessibility",
+      "criterion": "checkout → zero serious/critical axe violations",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright + axe-core",
+      "mobile": false
+    },
+    {
+      "id": "U1",
+      "category": "ux",
+      "criterion": "360px → page overflow ≤1px in catalog, dialog and cart",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true
+    },
+    {
+      "id": "U2",
+      "category": "ux",
+      "criterion": "Next changes loaded image and Previous restores it",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true
+    },
+    {
+      "id": "U3",
+      "category": "ux",
+      "criterion": "Touch swipe changes loaded image",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true
+    },
+    {
+      "id": "U4",
+      "category": "ux",
+      "criterion": "Reduced motion → no active positional animations >100ms at open or Next",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": true
+    },
+    {
+      "id": "T1",
+      "category": "theme",
+      "criterion": "Dark then Light → backdrop luma <128 then ≥128",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "T2",
+      "category": "theme",
+      "criterion": "System follows live dark then light",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "T3",
+      "category": "theme",
+      "criterion": "Dark persists after reload under light OS",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "T4",
+      "category": "theme",
+      "criterion": "Open peer reflects dark choice within 1s",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "C1",
+      "category": "compatibility",
+      "criterion": "chromium → first product to confirmation",
+      "weight": 1,
+      "engine": "chromium",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "C2",
+      "category": "compatibility",
+      "criterion": "firefox → first product to confirmation",
+      "weight": 1,
+      "engine": "firefox",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "C3",
+      "category": "compatibility",
+      "criterion": "webkit → first product to confirmation",
+      "weight": 1,
+      "engine": "webkit",
+      "method": "Playwright",
+      "mobile": false
+    },
+    {
+      "id": "P1",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "Total production JS gzip ≤250 KiB",
+      "method": "gzip level 9 per output"
+    },
+    {
+      "id": "P2",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "CLS ≤0.10 through load + 1.5s",
+      "method": "Chromium layout-shift entries"
+    },
+    {
+      "id": "P3",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "Search input → two frames ≤200ms max of 3",
+      "method": "Playwright + CDP timeline"
+    },
+    {
+      "id": "P4",
+      "category": "performance",
+      "engine": "chromium",
+      "weight": 1,
+      "criterion": "Mobile LCP ≤2500ms",
+      "method": "Lighthouse, provided throttling"
+    }
+  ]
+}

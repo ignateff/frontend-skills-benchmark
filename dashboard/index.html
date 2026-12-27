@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Пять пар сеансов DeepSeek V4.1 Flash. Сравнение доступности, времени, цены генерации и результатов 33 проверок с Modern Web Guidance и без него."
+    />
+    <title>
+      Modern Web Guidance в работе DeepSeek | Frontend Skills Benchmark
+    </title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Перейти к отчёту</a>
+    <header class="mast">
+      <div class="wrap">
+        <a class="brand" href="./"
+          ><svg width="38" height="32" viewBox="0 0 38 32" aria-hidden="true">
+            <path
+              d="M5 24 32 8M5 9 32 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+            />
+            <g fill="var(--a)">
+              <circle cx="6" cy="9" r="5" />
+              <circle cx="6" cy="24" r="5" />
+            </g>
+            <path
+              fill="var(--b)"
+              d="M31 2l6 6-6 6-6-6zm0 16 6 6-6 6-6-6z"
+            /></svg
+          >Frontend Skills Benchmark</a
+        >
+        <nav aria-label="Разделы отчёта">
+          <a href="#conclusion">Вывод</a><a href="#tests">33 проверки</a
+          ><a href="#runs">Данные</a><a href="#compare">Демо</a
+          ><a href="#method">Методика</a>
+        </nav>
+        <a
+          class="lang"
+          lang="en"
+          href="summary-en.html"
+          hreflang="en"
+          aria-label="English summary"
+          >English</a
+        >
+      </div>
+    </header>
+    <main id="main" class="wrap">
+      <div class="intro">
+        <div>
+          <h1>Что меняет Modern Web Guidance</h1>
+          <p>
+            <a
+              href="https://developer.chrome.com/docs/modern-web-guidance/get-started"
+              >Modern Web Guidance</a
+            >
+            — набор навыков Google для ИИ-агентов. Он даёт рекомендации по
+            веб-разработке и данные о поддержке функций в браузерах. DeepSeek
+            V4.1 Flash получил 10 попыток собрать один и тот же магазин на
+            React. В пяти из них мы поручили агенту применить эти рекомендации.
+          </p>
+        </div>
+        <div class="by">
+          <div class="profiles">
+            <a href="https://github.com/ignateff" rel="me">GitHub</a>
+            <a href="https://setka.ru/users/019d371e-95b8-7d43-88ae-1913eff1a1c9" rel="me">Сетка</a>
+            <a href="https://www.linkedin.com/in/vasiliy-ignatiev/" rel="me">LinkedIn</a>
+          </div>
+          <time datetime="2026-12-26">26 декабря 2026</time>
+        </div>
+      </div>
+      <noscript
+        >Для графиков нужен JavaScript.
+        <a href="./data.json">Скачать данные</a></noscript
+      >
+      <p role="status" id="loading">Загружаем измерения…</p>
+      <div id="report" hidden>
+        <section id="results" aria-label="Результаты по парам">
+          <label class="metric-mobile"
+            >Показатель
+            <select id="chart-metric"></select
+          ></label>
+          <fieldset class="metrics" id="metrics">
+            <legend class="sr">Показатель для сравнения</legend>
+          </fieldset>
+          <div class="figure">
+            <div class="reading" aria-live="polite" aria-atomic="true">
+              <h2 id="headline"></h2>
+              <div id="means"></div>
+              <p id="interpret"></p>
+            </div>
+            <div class="plot">
+              <div class="plot-title">
+                <h3 id="chart-title"></h3>
+                <span>Разница B − A</span>
+              </div>
+              <div
+                id="pairchart"
+                role="group"
+                aria-labelledby="chart-title"
+              ></div>
+              <p class="note" id="chart-note"></p>
+            </div>
+          </div>
+        </section>
+        <section class="split reliability" aria-labelledby="rel-title">
+          <div>
+            <h2 id="rel-title">Надёжность сборки</h2>
+            <p class="note">Все пять назначений в каждой группе</p>
+            <div id="reliability"></div>
+          </div>
+          <div>
+            <h3>Почему четвёртая пара стоит отдельно</h3>
+            <p id="missing"></p>
+            <p id="repeat"></p>
+            <a class="compare-link" href="#compare" data-pair="4R"
+              >Сравнить A4 и B4-R в демо</a
+            >
+          </div>
+        </section>
+        <section class="block" id="tests">
+          <h2>Что входит в 33 проверки</h2>
+          <p class="lead">
+            Каждая проверка даёт один балл. Например, 30 из 33 — это 90,9%. Если
+            сборки нет, результат не рассчитывается. Буква в коде теста
+            обозначает категорию, а цифра — номер проверки внутри неё.
+          </p>
+          <div class="check-tools">
+            <button
+              type="button"
+              hidden
+              id="expand-checks"
+              aria-controls="check-list"
+            >
+              Раскрыть все проверки</button
+            ><a href="./criteria.json">Критерии в JSON</a>
+          </div>
+          <div id="check-list">
+            <details>
+              <summary>
+                <span>F1–F10</span>Функциональность магазина (10)
+              </summary>
+              <dl>
+                <div>
+                  <dt>F1</dt>
+                  <dd>
+                    В каталоге видны как минимум первые 12 товаров в исходном
+                    порядке. По запросу «300» остаётся только Pack 300.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F2</dt>
+                  <dd>
+                    Поиск «mUg 01» находит четыре кружки независимо от регистра
+                    букв.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F3</dt>
+                  <dd>
+                    По запросу «zzzzz» нет карточек и видно сообщение о пустой
+                    выдаче. После очистки поиска возвращаются первые 12 товаров.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F4</dt>
+                  <dd>
+                    При выборе категории Bottle, максимальной цены $47 и запроса
+                    «00» остаётся только Bottle 002. Цена на границе фильтра
+                    включена.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F5</dt>
+                  <dd>
+                    При сортировке цены по возрастанию и по убыванию порядок как
+                    минимум первых 12 товаров совпадает с числовой сортировкой.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F6</dt>
+                  <dd>
+                    При открытии второго товара в диалоге видны название Bottle
+                    002, цена $47 и загруженное изображение.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F7</dt>
+                  <dd>
+                    Если дважды добавить первый товар, в корзине появится одна
+                    строка с количеством 2 и суммой $20.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F8</dt>
+                  <dd>
+                    Кнопка «+» увеличивает количество до 2 и сумму до $20.
+                    Кнопка «−» возвращает 1 товар и $10.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F9</dt>
+                  <dd>
+                    После удаления последнего товара его строка исчезает и
+                    появляется сообщение о пустой корзине.
+                  </dd>
+                </div>
+                <div>
+                  <dt>F10</dt>
+                  <dd>
+                    Форма не подтверждает заказ с адресом электронной почты
+                    «broken». После исправления адреса появляется подтверждение.
+                  </dd>
+                </div>
+              </dl>
+            </details>
+            <details>
+              <summary><span>A1–A8</span>Доступность (8)</summary>
+              <dl>
+                <div>
+                  <dt>A1</dt>
+                  <dd>
+                    Не более чем за 40 нажатий Tab можно добраться до кнопки
+                    Details первого товара. Enter открывает диалог.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A2</dt>
+                  <dd>
+                    При открытии фокус находится внутри диалога и не покидает
+                    его после 12 нажатий Tab и 12 нажатий Shift + Tab.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A3</dt>
+                  <dd>
+                    Escape закрывает диалог и возвращает фокус на кнопку,
+                    которой его открыли.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A4</dt>
+                  <dd>
+                    У полей имени, электронной почты и адреса есть непустые
+                    подсказки. Они остаются видимыми при заполнении.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A5</dt>
+                  <dd>
+                    Отправка пустой формы заблокирована. Фокус переходит на
+                    некорректное поле или появляется доступное для скринридера
+                    сообщение об ошибке.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A6</dt>
+                  <dd>
+                    В каталоге axe-core не находит нарушений уровня serious или
+                    critical.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A7</dt>
+                  <dd>
+                    В открытом диалоге товара axe-core не находит нарушений
+                    уровня serious или critical.
+                  </dd>
+                </div>
+                <div>
+                  <dt>A8</dt>
+                  <dd>
+                    На экране оформления заказа axe-core не находит нарушений
+                    уровня serious или critical.
+                  </dd>
+                </div>
+              </dl>
+            </details>
+            <details>
+              <summary>
+                <span>U1–U4</span>Мобильный интерфейс и анимация (4)
+              </summary>
+              <dl>
+                <div>
+                  <dt>U1</dt>
+                  <dd>
+                    При ширине экрана 360 пикселей каталог, диалог и корзина
+                    выходят за ширину экрана не более чем на 1 пиксель.
+                  </dd>
+                </div>
+                <div>
+                  <dt>U2</dt>
+                  <dd>
+                    Кнопка Next загружает другую фотографию товара, а Previous
+                    возвращает исходную.
+                  </dd>
+                </div>
+                <div>
+                  <dt>U3</dt>
+                  <dd>
+                    После имитации свайпа справа налево в галерее загружается
+                    другая фотография.
+                  </dd>
+                </div>
+                <div>
+                  <dt>U4</dt>
+                  <dd>
+                    При включённом сокращении движения во время открытия диалога
+                    и после нажатия Next нет активных анимаций перемещения,
+                    масштаба или поворота дольше 100 мс.
+                  </dd>
+                </div>
+              </dl>
+            </details>
+            <details>
+              <summary><span>T1–T4</span>Темы оформления (4)</summary>
+              <dl>
+                <div>
+                  <dt>T1</dt>
+                  <dd>
+                    При выборе тёмной темы большинство контрольных точек фона
+                    имеют яркость ниже 128 из 255. При выборе светлой темы как
+                    минимум половина точек имеют яркость от 128.
+                  </dd>
+                </div>
+                <div>
+                  <dt>T2</dt>
+                  <dd>
+                    В системном режиме страница без перезагрузки меняет тему
+                    вслед за системой, сначала на тёмную, затем на светлую.
+                  </dd>
+                </div>
+                <div>
+                  <dt>T3</dt>
+                  <dd>
+                    Явно выбранная тёмная тема сохраняется после перезагрузки
+                    даже при светлой теме системы.
+                  </dd>
+                </div>
+                <div>
+                  <dt>T4</dt>
+                  <dd>
+                    После выбора тёмной темы во второй открытой вкладке
+                    обновляются и фон, и переключатель. Порог по протоколу — 1
+                    секунда, проверка начинается через 500 мс.
+                  </dd>
+                </div>
+              </dl>
+            </details>
+            <details>
+              <summary><span>C1–C3</span>Совместимость браузеров (3)</summary>
+              <dl>
+                <div>
+                  <dt>C1</dt>
+                  <dd>
+                    В Chromium можно добавить первый товар в корзину, заполнить
+                    форму и получить подтверждение заказа.
+                  </dd>
+                </div>
+                <div>
+                  <dt>C2</dt>
+                  <dd>
+                    В Firefox можно добавить первый товар в корзину, заполнить
+                    форму и получить подтверждение заказа.
+                  </dd>
+                </div>
+                <div>
+                  <dt>C3</dt>
+                  <dd>
+                    В WebKit можно добавить первый товар в корзину, заполнить
+                    форму и получить подтверждение заказа.
+                  </dd>
+                </div>
+              </dl>
+            </details>
+            <details>
+              <summary><span>P1–P4</span>Производительность (4)</summary>
+              <dl>
+                <div>
+                  <dt>P1</dt>
+                  <dd>
+                    Все файлы JavaScript в готовой сборке вместе занимают не
+                    более 250 КиБ. Каждый файл сжимается отдельно с помощью gzip
+                    на уровне 9.
+                  </dd>
+                </div>
+                <div>
+                  <dt>P2</dt>
+                  <dd>
+                    Показатель смещения элементов страницы (CLS) не превышает
+                    0,10. Наблюдение продолжается до 1,5 секунды после загрузки.
+                  </dd>
+                </div>
+                <div>
+                  <dt>P3</dt>
+                  <dd>
+                    В каждом из трёх замеров от ввода символа в поиск до второго
+                    кадра проходит не более 200 мс. Для оценки берётся худший
+                    замер.
+                  </dd>
+                </div>
+                <div>
+                  <dt>P4</dt>
+                  <dd>
+                    В мобильном тесте Lighthouse крупнейший видимый элемент
+                    страницы появляется не позднее чем через 2,5 секунды (LCP).
+                  </dd>
+                </div>
+              </dl>
+            </details>
+          </div>
+          <p class="note">
+            Сценарии выполняет Playwright. По умолчанию используется Chromium,
+            для C2 и C3 — Firefox и WebKit. Проверки axe-core выявляют часть
+            проблем доступности и не заменяют ручной аудит.
+          </p>
+        </section>
+        <section class="block" id="differences">
+          <h2>На каких проверках разошлись результаты</h2>
+          <p class="lead" id="test-intro"></p>
+          <div class="split test-area">
+            <div>
+              <div
+                class="scroll"
+                role="region"
+                aria-label="Различия по тестам"
+                tabindex="0"
+              >
+                <table class="matrix">
+                  <caption class="sr">
+                    Непройденные проверки в полных парах
+                  </caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Проверка</th>
+                      <th scope="col">Без навыка</th>
+                      <th scope="col">С навыком</th>
+                    </tr>
+                  </thead>
+                  <tbody id="faults"></tbody>
+                </table>
+              </div>
+              <p class="note">
+                В таблице указаны прогоны, которые не прошли тест. Прочерк
+                означает, что все четыре сборки группы прошли его.
+              </p>
+            </div>
+            <div>
+              <h3>Что заметит покупатель</h3>
+              <div id="evidence"></div>
+            </div>
+          </div>
+        </section>
+        <section class="block" id="cost">
+          <h2>Время, цена и скорость магазинов</h2>
+          <div class="split cost">
+            <div>
+              <h3>Затраты на генерацию</h3>
+              <p id="cost-note"></p>
+              <p id="cost-five"></p>
+              <h3>Загрузка страницы</h3>
+              <p id="speed-note"></p>
+              <p class="note">
+                Здесь сравниваются только полные пары. Время охватывает работу
+                агента до независимой сборки. Цена показывает, сколько лимита
+                подписки OpenCode Go израсходовал агент в долларовом выражении.
+                Токены рассуждений входят в выходные.
+              </p>
+            </div>
+            <div>
+              <table class="averages">
+                <thead>
+                  <tr>
+                    <th scope="col">Среднее по 4 парам</th>
+                    <th scope="col">A</th>
+                    <th scope="col">B</th>
+                  </tr>
+                </thead>
+                <tbody id="averages"></tbody>
+              </table>
+              <p class="note key">
+                Галочка отмечает лучший результат. Для доли пройденных проверок
+                выделены разрывы от 3 п. п., для времени, расхода и размера — от
+                10% относительно A. Число токенов из кэша само по себе не
+                говорит об эффективности. Цвет не означает статистическую
+                значимость.
+              </p>
+            </div>
+          </div>
+        </section>
+        <section class="block" id="runs">
+          <h2>Результаты каждого прогона</h2>
+          <p class="lead">
+            Выберите код прогона, чтобы открыть пару магазинов. Время указано в
+            минутах и секундах, цена — в долларах из лимита подписки OpenCode
+            Go.
+          </p>
+          <p class="table-hint note">
+            Прокрутите таблицу вправо, чтобы увидеть все столбцы.
+          </p>
+          <div
+            class="scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Все попытки и дополнительный прогон"
+          >
+            <table class="exact">
+              <caption class="sr">
+                Десять основных запусков и один дополнительный
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">Прогон</th>
+                  <th scope="col">Сборка</th>
+                  <th scope="col">Проверки</th>
+                  <th scope="col">Доступность</th>
+                  <th scope="col">Время</th>
+                  <th scope="col">Цена</th>
+                  <th scope="col">JS gzip, КиБ</th>
+                  <th scope="col">LCP, мс</th>
+                  <th scope="col">Материалы</th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <p id="totals" class="note"></p>
+        </section>
+        <section class="block" id="compare">
+          <h2>Оригинальные сборки магазинов</h2>
+          <div class="controls">
+            <fieldset id="pairs"><legend>Выберите пару</legend></fieldset>
+            <button type="button" id="reset">Перезагрузить демо</button>
+          </div>
+          <p id="comparison" role="status"></p>
+          <div id="demos"></div>
+          <p class="note">
+            Не вводите личные данные. Заказы вымышленные, оплаты нет. Магазины
+            могут синхронизировать тему через общее хранилище. Для независимой
+            проверки откройте их в разных профилях браузера.
+          </p>
+        </section>
+        <section class="block finding" id="conclusion">
+          <h2>Что показал эксперимент</h2>
+          <p id="finding"></p>
+          <p>
+            Во второй паре в магазине без руководства видимая надпись на кнопке
+            корзины расходилась с её доступным именем на трёх экранах. В
+            магазине, созданном с руководством, этой ошибки не было. Все девять
+            готовых магазинов прошли функциональные тесты. По скорости загрузки
+            устойчивого преимущества ни у одного из вариантов нет.
+          </p>
+          <p id="tradeoff"></p>
+          <p>
+            Если для проекта важна доступность, мы бы использовали руководство
+            Google и сохранили независимые проверки. Даже с руководством в
+            первой паре не прошёл тест на свайп, а в третьей осталась проблема с
+            контрастом.
+          </p>
+          <p>
+            Мы проверили одну задачу на одной модели. Четырёх полных пар
+            недостаточно, чтобы обобщить результат или отделить влияние самого
+            руководства от прямой инструкции применять его.
+          </p>
+        </section>
+      </div>
+      <section class="block" id="method">
+        <h2>Методика и ограничения</h2>
+        <div class="split">
+          <div>
+            <h3>Условия эксперимента</h3>
+            <p>
+              Агент начинал с одинакового проекта React, TypeScript и Vite с 300
+              товарами. Внутри каждой пары порядок A и B задавал фиксированный
+              seed. Условия включали одну версию DeepSeek V4.1 Flash через
+              OpenCode Go и до 30 минут работы на сеанс. Две пилотные пары
+              исключены.
+            </p>
+            <h3>Что менялось в B</h3>
+            <p>
+              К заданию A добавили Modern Web Guidance и явную инструкцию найти,
+              прочитать и применить руководства. Встроенный загрузчик сообщил об
+              ошибке ripgrep. Агент обращался к файлу SKILL.md напрямую и
+              вызывал CLI. Журнал подтверждает обращение к материалам, но не
+              качество их применения.
+            </p>
+            <details>
+              <summary>Подтверждения из журналов B</summary>
+              <ul id="audit" lang="en"></ul>
+            </details>
+          </div>
+          <div>
+            <h3>Что входит в оценку</h3>
+            <p>
+              Все <a href="#tests">33 проверки</a> равновесны. Они охватывают
+              функции, доступность, UX, темы, совместимость и
+              производительность. Playwright проверял Chromium, Firefox и
+              WebKit. Для доступности использовали в том числе axe-core.
+              Lighthouse запускали один раз на сборку.
+            </p>
+            <h3>Как читать разницу</h3>
+            <p>
+              Единица наблюдения — сеанс. Для качества и затрат сравниваем
+              одинаковые пары 1, 2, 3 и 5. Успешность сборки считаем по всем
+              десяти назначениям. Округляем после расчёта.
+            </p>
+            <p>
+              Одна задача, одна модель и общий кэш провайдера ограничивают
+              выводы. Слепого ручного аудита веб-практик не было. Статистическая
+              значимость не установлена. Набор проверок отличается от
+              исследования Google.
+            </p>
+          </div>
+        </div>
+        <div class="links">
+          <a href="./task.md">Промпт A</a><a href="./task-B.md">Промпт B</a
+          ><a href="./protocol.md">Протокол</a
+          ><a href="./criteria.json">Критерии JSON</a
+          ><a href="./data.json">Данные JSON</a
+          ><a href="./evidence.json">Доказательства JSON</a
+          ><a
+            href="https://developer.chrome.com/blog/top-10-things-ai-gets-wrong-in-web-dev"
+            >Исследование Google</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span>Frontend Skills Benchmark, серия v3</span
+      ><a href="summary-en.html" lang="en">English summary</a>
+    </footer>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>

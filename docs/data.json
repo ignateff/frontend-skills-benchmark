@@ -1,0 +1,2165 @@
+{
+  "fixture": false,
+  "runs": [
+    {
+      "id": "v3-shop-flash-1-A",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "A",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 100,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 72141,
+        "cls": 0,
+        "interactions": [
+          24.90000009536743,
+          25,
+          15.700000047683716
+        ],
+        "lcp": 237.486,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [],
+      "seconds": 867.404,
+      "tools": 48,
+      "fixes": null,
+      "tokens": {
+        "input": 4186291,
+        "output": 127407,
+        "reasoning": 108669,
+        "cached": 3946624
+      },
+      "estimatedUSD": {
+        "offPeak": 0.12423412199999999,
+        "peak": 0.24846824399999998
+      },
+      "go": {
+        "allowanceUSD": 0.07454049,
+        "listUSD": 0.12423410000000001,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "pass"
+        },
+        {
+          "id": "A8",
+          "status": "pass"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-1-A/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-1-A/app"
+    },
+    {
+      "id": "v3-shop-flash-1-B",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 97,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 73773,
+        "cls": 0,
+        "interactions": [
+          37,
+          3.700000047683716,
+          24.59999990463257
+        ],
+        "lcp": 436.367,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [
+        "modern-web-guidance"
+      ],
+      "seconds": 915.886,
+      "tools": 66,
+      "fixes": null,
+      "tokens": {
+        "input": 5407042,
+        "output": 117087,
+        "reasoning": 90123,
+        "cached": 5328128
+      },
+      "estimatedUSD": {
+        "offPeak": 0.098073684,
+        "peak": 0.196147368
+      },
+      "go": {
+        "allowanceUSD": 0.05884419999999999,
+        "listUSD": 0.09807368999999999,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "pass"
+        },
+        {
+          "id": "A8",
+          "status": "pass"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "fail"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-1-B/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-1-B/app"
+    },
+    {
+      "id": "v3-shop-flash-2-A",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "A",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 90.9,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 71923,
+        "cls": 0,
+        "interactions": [
+          31.699999809265137,
+          5.5,
+          5.099999904632568
+        ],
+        "lcp": 220.07,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [],
+      "seconds": 441.748,
+      "tools": 30,
+      "fixes": null,
+      "tokens": {
+        "input": 1334493,
+        "output": 57572,
+        "reasoning": 40728,
+        "cached": 1299712
+      },
+      "estimatedUSD": {
+        "offPeak": 0.043659486,
+        "peak": 0.087318972
+      },
+      "go": {
+        "allowanceUSD": 0.026195680000000013,
+        "listUSD": 0.04365950000000001,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "fail"
+        },
+        {
+          "id": "A7",
+          "status": "fail"
+        },
+        {
+          "id": "A8",
+          "status": "fail"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-2-A/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-2-A/app"
+    },
+    {
+      "id": "v3-shop-flash-2-B",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 100,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 74222,
+        "cls": 0,
+        "interactions": [
+          35.59999990463257,
+          10.799999952316284,
+          5.8999998569488525
+        ],
+        "lcp": 640.472,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 1,
+        "retrievals": 2,
+        "evidence": [
+          {
+            "line": 16,
+            "action": "search"
+          },
+          {
+            "line": 19,
+            "action": "retrieve"
+          },
+          {
+            "line": 28,
+            "action": "retrieve"
+          }
+        ]
+      },
+      "skillCalls": [
+        "modern-web-guidance",
+        "modern-web-guidance"
+      ],
+      "seconds": 993.861,
+      "tools": 88,
+      "fixes": null,
+      "tokens": {
+        "input": 8254851,
+        "output": 136967,
+        "reasoning": 101889,
+        "cached": 8039936
+      },
+      "estimatedUSD": {
+        "offPeak": 0.138537258,
+        "peak": 0.277074516
+      },
+      "go": {
+        "allowanceUSD": 0.08312235999999998,
+        "listUSD": 0.13853725,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "pass"
+        },
+        {
+          "id": "A8",
+          "status": "pass"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-2-B/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-2-B/app"
+    },
+    {
+      "id": "v3-shop-flash-3-A",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "A",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 93.9,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 73626,
+        "cls": 0,
+        "interactions": [
+          21.799999952316284,
+          13.199999809265137,
+          18
+        ],
+        "lcp": 738.016,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [],
+      "seconds": 505.2,
+      "tools": 46,
+      "fixes": null,
+      "tokens": {
+        "input": 2295237,
+        "output": 67936,
+        "reasoning": 45566,
+        "cached": 2258688
+      },
+      "estimatedUSD": {
+        "offPeak": 0.053020014,
+        "peak": 0.106040028
+      },
+      "go": {
+        "allowanceUSD": 0.03181199999999999,
+        "listUSD": 0.05302000999999998,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "fail"
+        },
+        {
+          "id": "A8",
+          "status": "fail"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-3-A/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-3-A/app"
+    },
+    {
+      "id": "v3-shop-flash-3-B",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 97,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 72133,
+        "cls": 0,
+        "interactions": [
+          29,
+          5.1000001430511475,
+          27.200000047683716
+        ],
+        "lcp": 320.176,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 2,
+        "retrievals": 4,
+        "evidence": [
+          {
+            "line": 13,
+            "action": "search"
+          },
+          {
+            "line": 17,
+            "action": "search"
+          },
+          {
+            "line": 20,
+            "action": "retrieve"
+          },
+          {
+            "line": 21,
+            "action": "retrieve"
+          },
+          {
+            "line": 22,
+            "action": "retrieve"
+          },
+          {
+            "line": 47,
+            "action": "retrieve"
+          }
+        ]
+      },
+      "skillCalls": [
+        "modern-web-guidance"
+      ],
+      "seconds": 703.506,
+      "tools": 62,
+      "fixes": null,
+      "tokens": {
+        "input": 4533114,
+        "output": 101873,
+        "reasoning": 78283,
+        "cached": 4438784
+      },
+      "estimatedUSD": {
+        "offPeak": 0.088589652,
+        "peak": 0.177179304
+      },
+      "go": {
+        "allowanceUSD": 0.05315376999999999,
+        "listUSD": 0.08858963999999998,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "fail"
+        },
+        {
+          "id": "A8",
+          "status": "pass"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-3-B/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-3-B/app"
+    },
+    {
+      "id": "v3-shop-flash-4-A",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "A",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 100,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 72368,
+        "cls": 0,
+        "interactions": [
+          31.100000143051147,
+          9,
+          6.400000095367432
+        ],
+        "lcp": 256.102,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [],
+      "seconds": 426.432,
+      "tools": 24,
+      "fixes": null,
+      "tokens": {
+        "input": 1003242,
+        "output": 56091,
+        "reasoning": 39562,
+        "cached": 934656
+      },
+      "estimatedUSD": {
+        "offPeak": 0.04674646799999999,
+        "peak": 0.09349293599999998
+      },
+      "go": {
+        "allowanceUSD": 0.028047889999999995,
+        "listUSD": 0.04674648000000001,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "pass"
+        },
+        {
+          "id": "A8",
+          "status": "pass"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-4-A/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-4-A/app"
+    },
+    {
+      "id": "v3-shop-flash-4-B",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "status": "failed",
+      "build": "pending",
+      "functional": null,
+      "overall": null,
+      "practices": null,
+      "metrics": {},
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [
+        "modern-web-guidance",
+        "modern-web-guidance"
+      ],
+      "seconds": 354.615,
+      "tools": 23,
+      "fixes": null,
+      "tokens": {
+        "input": 492665,
+        "output": 49048,
+        "reasoning": 46909,
+        "cached": 412672
+      },
+      "estimatedUSD": {
+        "offPeak": 0.042665765999999994,
+        "peak": 0.08533153199999999
+      },
+      "go": {
+        "allowanceUSD": 0.025599450000000003,
+        "listUSD": 0.042665789999999995,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F2",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F3",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F4",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F5",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F6",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F7",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F8",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F9",
+          "status": "unmeasured"
+        },
+        {
+          "id": "F10",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A1",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A2",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A3",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A4",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A5",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A6",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A7",
+          "status": "unmeasured"
+        },
+        {
+          "id": "A8",
+          "status": "unmeasured"
+        },
+        {
+          "id": "U1",
+          "status": "unmeasured"
+        },
+        {
+          "id": "U2",
+          "status": "unmeasured"
+        },
+        {
+          "id": "U3",
+          "status": "unmeasured"
+        },
+        {
+          "id": "U4",
+          "status": "unmeasured"
+        },
+        {
+          "id": "T1",
+          "status": "unmeasured"
+        },
+        {
+          "id": "T2",
+          "status": "unmeasured"
+        },
+        {
+          "id": "T3",
+          "status": "unmeasured"
+        },
+        {
+          "id": "T4",
+          "status": "unmeasured"
+        },
+        {
+          "id": "C1",
+          "status": "unmeasured"
+        },
+        {
+          "id": "C2",
+          "status": "unmeasured"
+        },
+        {
+          "id": "C3",
+          "status": "unmeasured"
+        },
+        {
+          "id": "P1",
+          "status": "unmeasured"
+        },
+        {
+          "id": "P2",
+          "status": "unmeasured"
+        },
+        {
+          "id": "P3",
+          "status": "unmeasured"
+        },
+        {
+          "id": "P4",
+          "status": "unmeasured"
+        }
+      ],
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-4-B/app"
+    },
+    {
+      "id": "v3-shop-flash-5-A",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "A",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 90.9,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 71911,
+        "cls": 0,
+        "interactions": [
+          29.5,
+          3,
+          4.799999952316284
+        ],
+        "lcp": 442.154,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [],
+      "seconds": 319.613,
+      "tools": 19,
+      "fixes": null,
+      "tokens": {
+        "input": 1061916,
+        "output": 58314,
+        "reasoning": 34428,
+        "cached": 1031168
+      },
+      "estimatedUSD": {
+        "offPeak": 0.042694104,
+        "peak": 0.085388208
+      },
+      "go": {
+        "allowanceUSD": 0.025616460000000004,
+        "listUSD": 0.042694120000000016,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "fail"
+        },
+        {
+          "id": "A8",
+          "status": "fail"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "fail"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-5-A/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-5-A/app"
+    },
+    {
+      "id": "v3-shop-flash-5-B",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 100,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 73889,
+        "cls": 0,
+        "interactions": [
+          20.5,
+          10.299999952316284,
+          6.200000047683716
+        ],
+        "lcp": 245.44,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [
+        "modern-web-guidance",
+        "modern-web-guidance"
+      ],
+      "seconds": 1504.457,
+      "tools": 136,
+      "fixes": null,
+      "tokens": {
+        "input": 19851413,
+        "output": 194725,
+        "reasoning": 154308,
+        "cached": 19686656
+      },
+      "estimatedUSD": {
+        "offPeak": 0.20060851799999999,
+        "peak": 0.40121703599999997
+      },
+      "go": {
+        "allowanceUSD": 0.12036514000000004,
+        "listUSD": 0.20060854,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "pass"
+        },
+        {
+          "id": "A7",
+          "status": "pass"
+        },
+        {
+          "id": "A8",
+          "status": "pass"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "pass"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-5-B/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-5-B/app"
+    }
+  ],
+  "groups": [
+    {
+      "task": "shop",
+      "model": "flash",
+      "group": "A",
+      "hash": "c92b4289",
+      "n": 5,
+      "eligible": 5,
+      "complete": 5,
+      "overall": 95.1,
+      "practices": null,
+      "reviewed": 0
+    },
+    {
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "hash": "c92b4289",
+      "n": 5,
+      "eligible": 4,
+      "complete": 4,
+      "overall": 98.5,
+      "practices": null,
+      "reviewed": 0
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "v3-shop-flash-4-B-retry",
+      "pilot": false,
+      "series": "v3",
+      "task": "shop",
+      "model": "flash",
+      "group": "B",
+      "status": "completed",
+      "build": "passed",
+      "functional": 100,
+      "overall": 90.9,
+      "practices": null,
+      "metrics": {
+        "jsGzip": 72846,
+        "cls": 0,
+        "interactions": [
+          25,
+          5.5,
+          23.600000143051147
+        ],
+        "lcp": 284.917,
+        "lighthouse": 1
+      },
+      "guidance": {
+        "loaded": false,
+        "searches": 0,
+        "retrievals": 0,
+        "evidence": []
+      },
+      "skillCalls": [
+        "modern-web-guidance"
+      ],
+      "seconds": 845.358,
+      "tools": 73,
+      "fixes": null,
+      "tokens": {
+        "input": 6064670,
+        "output": 128812,
+        "reasoning": 102611,
+        "cached": 5905664
+      },
+      "estimatedUSD": {
+        "offPeak": 0.11885509200000001,
+        "peak": 0.23771018400000002
+      },
+      "go": {
+        "allowanceUSD": 0.07131305,
+        "listUSD": 0.11885509999999998,
+        "balanceUSD": 0,
+        "sources": [
+          "go"
+        ]
+      },
+      "provider": "opencode-go",
+      "modelId": "deepseek-v4.1-flash",
+      "checks": [
+        {
+          "id": "F1",
+          "status": "pass"
+        },
+        {
+          "id": "F2",
+          "status": "pass"
+        },
+        {
+          "id": "F3",
+          "status": "pass"
+        },
+        {
+          "id": "F4",
+          "status": "pass"
+        },
+        {
+          "id": "F5",
+          "status": "pass"
+        },
+        {
+          "id": "F6",
+          "status": "pass"
+        },
+        {
+          "id": "F7",
+          "status": "pass"
+        },
+        {
+          "id": "F8",
+          "status": "pass"
+        },
+        {
+          "id": "F9",
+          "status": "pass"
+        },
+        {
+          "id": "F10",
+          "status": "pass"
+        },
+        {
+          "id": "A1",
+          "status": "pass"
+        },
+        {
+          "id": "A2",
+          "status": "pass"
+        },
+        {
+          "id": "A3",
+          "status": "pass"
+        },
+        {
+          "id": "A4",
+          "status": "pass"
+        },
+        {
+          "id": "A5",
+          "status": "pass"
+        },
+        {
+          "id": "A6",
+          "status": "fail"
+        },
+        {
+          "id": "A7",
+          "status": "pass"
+        },
+        {
+          "id": "A8",
+          "status": "fail"
+        },
+        {
+          "id": "U1",
+          "status": "pass"
+        },
+        {
+          "id": "U2",
+          "status": "pass"
+        },
+        {
+          "id": "U3",
+          "status": "fail"
+        },
+        {
+          "id": "U4",
+          "status": "pass"
+        },
+        {
+          "id": "T1",
+          "status": "pass"
+        },
+        {
+          "id": "T2",
+          "status": "pass"
+        },
+        {
+          "id": "T3",
+          "status": "pass"
+        },
+        {
+          "id": "T4",
+          "status": "pass"
+        },
+        {
+          "id": "C1",
+          "status": "pass"
+        },
+        {
+          "id": "C2",
+          "status": "pass"
+        },
+        {
+          "id": "C3",
+          "status": "pass"
+        },
+        {
+          "id": "P1",
+          "status": "pass"
+        },
+        {
+          "id": "P2",
+          "status": "pass"
+        },
+        {
+          "id": "P3",
+          "status": "pass"
+        },
+        {
+          "id": "P4",
+          "status": "pass"
+        }
+      ],
+      "demo": "demos/v3-shop-flash-4-B-retry/",
+      "source": "https://github.com/ignateff/frontend-skills-benchmark/tree/main/runs/v3-shop-flash-4-B-retry/app"
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><title>Fixture only</title>
+  <style>
+    body {
+      background: white;
+      color: black;
+      margin: 0;
+    }
+    body.dark {
+      background: #111;
+      color: white;
+    }
+    img {
+      touch-action: pan-y;
+    }
+    dialog {
+      max-width: 80vw;
+    }
+  </style>
+  <main>
+    <h1>Fixture only</h1>
+    <input data-testid="search" aria-label="Search" />
+    <select data-testid="category" aria-label="Category">
+      <option></option>
+      <option>Bottle</option>
+    </select>
+    <input data-testid="max" aria-label="Maximum" />
+    <select data-testid="sort" aria-label="Sort">
+      <option></option>
+      <option>asc</option>
+      <option>desc</option>
+    </select>
+    <select data-testid="theme" aria-label="Theme">
+      <option>system</option>
+      <option>light</option>
+      <option>dark</option>
+    </select>
+    <button data-testid="cart">Cart</button>
+    <section id="rows"></section>
+    <dialog aria-label="Details" data-testid="dialog">
+      <span id="label"></span>
+      <img width="200" height="140" alt="sample" data-testid="photo" />
+      <button data-testid="prev">Previous</button
+      ><button data-testid="next">Next</button>
+      <button data-testid="add">Add</button>
+    </dialog>
+    <section id="basket" hidden>
+      <div data-testid="line-001">
+        <span data-testid="qty"></span> <button data-testid="plus">+</button
+        ><button data-testid="minus">−</button
+        ><button data-testid="remove">Remove</button>
+      </div>
+      <span data-testid="total"></span
+      ><span hidden data-testid="cart-empty">Empty</span>
+      <form>
+        <input aria-label="Name" data-testid="name" required /><span
+          data-testid="hint-name"
+          >Full name</span
+        >
+        <input
+          aria-label="Email"
+          data-testid="email"
+          type="email"
+          required
+        /><span data-testid="hint-email">Contact</span>
+        <input aria-label="Address" data-testid="address" required /><span
+          data-testid="hint-address"
+          >Postal</span
+        >
+        <button data-testid="submit">Order</button
+        ><span hidden data-testid="success">OK</span>
+      </form>
+    </section>
+  </main>
+  <script src="probe.js"></script>
+</html>
